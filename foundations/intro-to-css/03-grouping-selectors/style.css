@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+.accept,
+.no-accept {
+    font-family: Helvetica, "Times New Roman", sans-serif;
+    font-size: 28px;
+}
+
+.accept {
+    background-color: black;
+    color: white;
+}
+
+.no-accept {
+    background-color: yellow;
+}
