@@ -1,1 +1,19 @@
 /* Add CSS Styling */
+.impar {
+    background-color: pink;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+.ajustada {
+    font-size: 24px;
+}
+
+#dos {
+    color: blue;
+    font-size: 36px;
+}
+
+#cuatro {
+    background-color: greenyellow;
+    font-weight: bold;
+}
